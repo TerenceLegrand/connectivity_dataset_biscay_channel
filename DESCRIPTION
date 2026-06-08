@@ -1,6 +1,6 @@
 Package: connectivity_dataset_biscay_channel
 Type: Package
-Title: The Title of the Project
+Title: A dataset of potential connectivity of hard-substrate benthic communities in the English Channel–Bay of Biscay (1998-2025)
 Version: 0.0.0.9000
 Authors@R: c(
     person(given   = "Terence",

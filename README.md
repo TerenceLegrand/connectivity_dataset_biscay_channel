@@ -1,16 +1,18 @@
+
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# connectivity\_dataset\_biscay\_channel <img src="figures/readme/compendium-sticker.png" align="right" style="float:right; height:120px;"/>
+# connectivity_dataset_biscay_channel <img src="figures/readme/Figure_1.png" align="right" style="float:right; height:120px;"/>
 
 <!-- badges: start -->
 
-[![License: GPL (&gt;=
+[![License: GPL (\>=
 3)](https://img.shields.io/badge/License-GPL%20%28%3E%3D%203%29-blue.svg)](https://choosealicense.com/licenses/gpl-3.0/)
 [![Project Status:
 WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
 <!-- badges: end -->
 
 <p align="left">
+
 • <a href="#overview">Overview</a><br> • <a href="#data-sources">Data
 sources</a><br> • <a href="#workflow">Workflow</a><br> •
 <a href="#content">Content</a><br> •
@@ -23,7 +25,11 @@ sources</a><br> • <a href="#workflow">Workflow</a><br> •
 
 ## Overview
 
-This project is dedicated to… **{{ DESCRIBE YOUR PROJECT }}**
+The project `connectivity_dataset_biscay_channel` provides functions to
+download, access, manipulate, and explore the dataset of potential
+connectivity of hard-substrate benthic communities in the English
+Channel–Bay of Biscay (1998–2025), described in \[X\] and available in
+\[X\].
 
 ## Data sources
 
@@ -47,14 +53,14 @@ The analysis pipeline follows these steps:
 
 This repository is structured as follow:
 
--   [`DESCRIPTION`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/DESCRIPTION):
-    contains project metadata (authors, date, dependencies, etc.)
+- [`DESCRIPTION`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/DESCRIPTION):
+  contains project metadata (authors, date, dependencies, etc.)
 
--   [`make.R`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/make.R):
-    main R script to run the entire project
+- [`make.R`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/make.R):
+  main R script to download the dataset and run the usage example
 
--   [`R/`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/R):
-    contains R functions developed especially for this project
+- [`R/`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/R):
+  contains R functions developed especially for explore the dataset
 
 **{{ LIST ADDITIONAL FILES/FOLDER }}**
 
@@ -62,13 +68,13 @@ This repository is structured as follow:
 
 To install this compendium:
 
--   [Fork](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
-    this repository using the GitHub interface.
--   [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
-    your fork using `git clone fork-url` (replace `fork-url` by the URL
-    of your fork). Alternatively, open [RStudio
-    IDE](https://posit.co/products/open-source/rstudio/) and create a
-    New Project from Version Control.
+- [Fork](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
+  this repository using the GitHub interface.
+- [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+  your fork using `git clone fork-url` (replace `fork-url` by the URL of
+  your fork). Alternatively, open [RStudio
+  IDE](https://posit.co/products/open-source/rstudio/) and create a New
+  Project from Version Control.
 
 ## Usage
 
@@ -76,14 +82,16 @@ Launch the
 [`make.R`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/make.R)
 file with:
 
-    source("make.R")
+``` r
+source("make.R")
+```
 
 **Notes**
 
--   All required packages listed in the `DESCRIPTION` file will be
-    installed (if necessary)
--   All required packages and R functions will be loaded
--   Some analyses listed in the `make.R` might take time
+- All required packages listed in the `DESCRIPTION` file will be
+  installed (if necessary)
+- All required packages and R functions will be loaded
+- Some analyses listed in the `make.R` might take time
 
 ## Citation
 

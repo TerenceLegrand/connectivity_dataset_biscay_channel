@@ -14,7 +14,7 @@ knitr::opts_chunk$set(collapse  = TRUE,
 
 
 
-connectivity_dataset_biscay_channel <img src="figures/readme/compendium-sticker.png" align="right" style="float:right; height:120px;"/>
+connectivity_dataset_biscay_channel <img src="figures/readme/Figure_1.png" align="right" style="float:right; height:120px;"/>
 =========================================================
 
 <!-- badges: start -->
@@ -41,9 +41,9 @@ connectivity_dataset_biscay_channel <img src="figures/readme/compendium-sticker.
 
 ## Overview
 
-This project is dedicated to... **{{ DESCRIBE YOUR PROJECT }}**
-
-
+The project `connectivity_dataset_biscay_channel` provides functions to download, access, manipulate, and explore the
+dataset of potential connectivity of hard-substrate benthic communities
+in the English Channel–Bay of Biscay (1998–2025), described in [X] and available in [X].
 
 ## Data sources
 
@@ -73,10 +73,10 @@ This repository is structured as follow:
 contains project metadata (authors, date, dependencies, etc.)
 
 - [`make.R`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/make.R):
-main R script to run the entire project
+main R script to download the dataset and run the usage example 
 
 - [`R/`](https://github.com/TerenceLegrand/connectivity_dataset_biscay_channel/tree/main/R):
-contains R functions developed especially for this project
+contains R functions developed especially for explore the dataset
 
 **{{ LIST ADDITIONAL FILES/FOLDER }}**
 
@@ -111,7 +111,6 @@ source("make.R")
 - Some analyses listed in the `make.R` might take time
 
 
-
 ## Citation
 
 Please use the following citation: 
@@ -134,7 +133,6 @@ By contributing to this project, you agree to abide by its terms.
 ## Acknowledgments
 
 **{{ OPTIONAL SECTION }}**
-
 
 
 ## References
