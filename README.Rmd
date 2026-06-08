@@ -18,6 +18,8 @@ connectivity_dataset_biscay_channel <img src="figures/readme/compendium-sticker.
 =========================================================
 
 <!-- badges: start -->
+[![License: GPL (>= 3)](https://img.shields.io/badge/License-GPL%20%28%3E%3D%203%29-blue.svg)](https://choosealicense.com/licenses/gpl-3.0/)
+[![Project Status: WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
 <!-- badges: end -->
 
 
